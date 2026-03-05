@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Dashboard</title> <!-- Painel -->
+</head>
+
+<body>
+
+  <header> <!--Cabeçalho-->
+    <h1>Monitoramento de Entregas</h1>
+  </header>
+
+  <main class="container"> <!-- O Conteudo Principal. Uma Caixa que contem outras Coisas Dentro-->
+    <section class="painel-cards"> <!-- Seção-->
+
+      <div class=" card status-entregue" > <!--Nesse caso o CSS vai intender que dentro dessa Class existe dois Times o Time: "card" e o Time: "status-entregue"-->
+        <h2>Entregues</h2>
+        <p class="numeros" id="total-entregue">0</p>
+      </div>
+
+       <div class=" card status-transito">
+        <h2>Em Transito</h2>
+        <p class="numeros" id="total-transito" >0</p>
+      </div>
+
+       <div class="card status-atrasos">
+        <h2>Atrasos</h2>
+        <p class="numeros" id="total-atrasos">0</p>
+      </div>
+
+      <div class=" card status-baixados">
+        <h2>Baixados</h2>
+        <p class="numeros" id="total-baixados">0</p>
+      </div>
+
+    </section>
+
+     <div class="acoes">
+    <button id="simular">Simular nova entrega</button>
+    </div>
+
+  </main>
+
+
+
+
+<script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box; /* Utilizado para não deixar o elemento expandir com o Padding*/
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #f0f2f5; /*Cor de Fundo*/
+  color: #333;
+}
+
+header {
+  background-color: #1a237e;
+  color: white;
+  padding: 20px;  /* Preenchimento interno, Não permite que o Elemento encoste na Borda*/
+  text-align: center; /* Alinha o Texto no Centro da Tela*/
+  margin-bottom:30px; /* Cria um Espaço Vago entre Ele e o Elemento de Baixo*/
+}
+
+.container{
+  max-width: 1200px; /* Serve para colocar um limite na largura da Aplicação evitando quebrar o Layout*/
+  margin:0 auto; /* Centraliza o Container na Tela*/
+  padding: 0 20px; /* Serve para não deixar o Texto encostar nas Bordas Laterais*/
+}
+
+.painel-cards{
+
+  display: flex; /* Ativa o Modo Flexivel*/
+  flex-wrap: wrap; /* Se não couber na Linha, Ele Joga o Elemento para a Linha de Baixo*/
+  gap:25px; /* Cria Espaço entre os Itens*/
+  justify-content: center; /* Serve para Defenir como os Itens Serão Distribuidos ( Nesse Caso No Centro)*/
+}
+
+.status-entregue,.status-transito, .status-atrasos, .status-baixados {
+
+  background-color: #ffffff;
+  padding: 25px;
+  width: 250px; /* Define o tamanho do elemento. Nesse caso sera a LARGURA.*/
+  text-align: center;
+  box-shadow: 0 4PX 10px; /* Uma sombra leve para dar profundidade */
+  border-radius: 8px; /* Serve para deixar as Bordas Mais Arredondadas*/
+  
+    }
+
+
+.card:hover{
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+  cursor: pointer;
+    }
+
+    
+
+.status-entregue{
+border-top: 15px solid  #32CD32;
+}
+
+.status-entregue h2{
+color: #228B22;
+font-size: 25px;
+text-transform: uppercase;  /* Converte o título para maiúsculas */
+}
+
+.status-transito{
+border-top: 15px solid #FFA500;
+  }
+
+.status-transito h2{
+color:#FF8C00;
+font-size: 25px;
+text-transform: uppercase;
+  }
+
+.status-atrasos{
+border-top: 15px solid #FF4500;
+  }
+
+.status-atrasos h2{
+color: #FF6347;
+font-size: 25px;
+text-transform: uppercase;
+ } 
+
+.status-baixados{
+border-top: 15px solid #00BFFF;
+  }
+
+.status-baixados h2{
+color: #1E90FF;
+font-size: 25px;
+text-transform: uppercase;
+}
+
+.numeros{
+font-size: 20px; /* Número bem grande */
+font-weight: bold; /* Bem negrito */
+margin: 8px; /* Espaço em cima e embaixo do número */
+}
+
+.acoes {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+#simular {
+  background-color: #1a237e;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#simular:hover {
+  background-color: #303f9f;
+}
+ 
